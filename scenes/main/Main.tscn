@@ -21,6 +21,7 @@
 [ext_resource type="Script" path="res://scripts/managers/ProgressionManager.gd" id="26_pm"]
 [ext_resource type="Script" path="res://scripts/managers/DayNightManager.gd" id="27_dn"]
 [ext_resource type="Script" path="res://scripts/managers/AudioManager.gd" id="28_am"]
+[ext_resource type="Script" path="res://scripts/managers/SaveManager.gd" id="29_sm"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-007_Apron.glb" id="14_apron"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-004_Taxiway_Segment.glb" id="15_taxi"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/STR-005_Jet_Bridge.glb" id="16_bridge"]
@@ -166,7 +167,10 @@ world_env = NodePath("../WorldEnvironment")
 [node name="AudioManager" type="Node" parent="."]
 script = ExtResource("28_am")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "progression_manager", "day_night_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "fuel_tanker", "pushback_tug", "taxi_waypoints")]
+[node name="SaveManager" type="Node" parent="."]
+script = ExtResource("29_sm")
+
+[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "progression_manager", "day_night_manager", "save_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "fuel_tanker", "pushback_tug", "taxi_waypoints")]
 script = ExtResource("2_gm")
 passenger_scene = ExtResource("4_pax")
 aircraft = NodePath("../RegionalAircraft")
@@ -175,6 +179,7 @@ flight_manager = NodePath("../FlightManager")
 construction_manager = NodePath("../ConstructionManager")
 progression_manager = NodePath("../ProgressionManager")
 day_night_manager = NodePath("../DayNightManager")
+save_manager = NodePath("../SaveManager")
 hud = NodePath("../HUD")
 spawn_point = NodePath("../SpawnPoint")
 checkin_point = NodePath("../CheckInPoint")

@@ -26,6 +26,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		var delta: Vector2 = mm.position - _last_mouse_pos
 		_last_mouse_pos = mm.position
 		_pan(delta)
+	elif event is InputEventScreenDrag:
+		var sd := event as InputEventScreenDrag
+		_pan(sd.relative)
 
 
 func _pan(delta: Vector2) -> void:

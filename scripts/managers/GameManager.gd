@@ -9,6 +9,7 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 @export var construction_manager: Node
 @export var progression_manager: Node
 @export var day_night_manager: Node
+@export var save_manager: Node
 @export var hud: Control
 @export var spawn_point: Node3D
 @export var checkin_point: Node3D
@@ -34,6 +35,19 @@ func _ready() -> void:
 
 
 func _init_connections() -> void:
+	if save_manager:
+		var saved: Dictionary = save_manager.load_game()
+		if not saved.is_empty():
+			if economy:
+				economy.cash = int(saved.get("cash", economy.starting_cash))
+				economy.flights_completed = int(saved.get("flights_completed", 0))
+				economy.passengers_served = int(saved.get("passengers_served", 0))
+				economy.total_revenue = int(saved.get("total_revenue", 0))
+				economy.total_expenses = int(saved.get("total_expenses", 0))
+			terminal_level = int(saved.get("terminal_level", 1))
+			if progression_manager:
+				progression_manager.add_xp(int(saved.get("xp", 0)))
+
 	if economy and hud:
 		economy.cash_changed.connect(_on_cash_changed)
 		economy.stats_changed.connect(hud.update_stats)
@@ -92,6 +106,7 @@ func _on_upgrade_requested() -> void:
 		terminal_level += 1
 		upgrade_cost = int(upgrade_cost * 1.6)
 		_on_cash_changed(economy.cash)
+		_save_progress()
 
 
 func _on_cash_changed(new_cash: int) -> void:
@@ -159,6 +174,21 @@ func _on_flight_completed(passenger_count: int, _default_reward: int) -> void:
 			progression_manager.check_flight_achievements(economy.flights_completed)
 	if flight_manager:
 		flight_manager.advance_schedule()
+	_save_progress()
+
+
+func _save_progress() -> void:
+	if not save_manager or not economy:
+		return
+	save_manager.save_game({
+		"cash": economy.cash,
+		"flights_completed": economy.flights_completed,
+		"passengers_served": economy.passengers_served,
+		"total_revenue": economy.total_revenue,
+		"total_expenses": economy.total_expenses,
+		"terminal_level": terminal_level,
+		"xp": progression_manager.xp if progression_manager else 0,
+	})
 
 
 func _on_aircraft_state_changed(new_state: int) -> void:
