@@ -87,6 +87,12 @@ theme_override_colors/font_color = Color(0.35, 0.95, 0.55, 1)
 theme_override_font_sizes/font_size = 20
 text = "Cash: $50,000"
 
+[node name="LevelLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.85, 1, 1)
+theme_override_font_sizes/font_size = 17
+text = "Lv.1 Small Regional (0/100 XP)"
+
 [node name="StatsLabel" type="Label" parent="TopBar/HBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.96, 1, 1)

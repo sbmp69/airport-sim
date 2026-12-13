@@ -6,6 +6,7 @@ signal build_selected(building_id: String)
 signal build_cancelled
 
 @onready var cash_label: Label = $TopBar/HBox/CashLabel
+@onready var level_label: Label = $TopBar/HBox/LevelLabel
 @onready var stats_label: Label = $TopBar/HBox/StatsLabel
 @onready var status_label: Label = $TopBar/HBox/StatusLabel
 @onready var flight_label: Label = $FlightPanel/VBox/FlightLabel
@@ -27,6 +28,19 @@ func _ready() -> void:
 
 func update_cash(amount: int) -> void:
 	cash_label.text = "Cash: $%d" % amount
+
+
+func update_level(level: int, title: String, xp: int, next_xp: int) -> void:
+	level_label.text = "Lv.%d %s (%d/%d XP)" % [level, title, xp, next_xp]
+
+
+func show_achievement(title: String, reward: int) -> void:
+	build_hint.visible = true
+	build_hint.text = "Achievement Unlocked: %s (+$%d)" % [title, reward]
+	get_tree().create_timer(3.5).timeout.connect(func() -> void:
+		if not build_hint.text.begins_with("Placing:"):
+			build_hint.visible = false
+	)
 
 
 func update_stats(flights: int, passengers: int, net_profit: int) -> void:

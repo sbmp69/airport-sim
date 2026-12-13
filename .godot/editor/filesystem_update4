@@ -2,3 +2,4 @@ res://scripts/managers/EconomyManager.gd
 res://scripts/managers/GameManager.gd
 res://scripts/passengers/Passenger.gd
 res://scripts/ui/HUD.gd
+res://scripts/managers/FlightManager.gd

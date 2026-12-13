@@ -7,6 +7,7 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 @export var economy: Node
 @export var flight_manager: Node
 @export var construction_manager: Node
+@export var progression_manager: Node
 @export var hud: Control
 @export var spawn_point: Node3D
 @export var checkin_point: Node3D
@@ -20,6 +21,7 @@ var terminal_level: int = 1
 var upgrade_cost: int = 10000
 var _passive_bonus_per_flight: int = 0
 var _cost_reduction_per_flight: int = 0
+var _buildings_built: int = 0
 var _pending_passengers: int = 0
 var _spawn_timer: float = 0.0
 var _passengers_to_spawn: int = 0
@@ -40,6 +42,10 @@ func _init_connections() -> void:
 	if flight_manager and hud:
 		flight_manager.schedule_updated.connect(hud.update_flight_info)
 		hud.update_flight_info(flight_manager.get_current_flight())
+
+	if progression_manager and hud:
+		progression_manager.level_changed.connect(hud.update_level)
+		progression_manager.achievement_unlocked.connect(_on_achievement_unlocked)
 
 	if aircraft:
 		aircraft.state_changed.connect(_on_aircraft_state_changed)
@@ -126,6 +132,17 @@ func _on_passenger_boarded(_pax: Node3D) -> void:
 func _on_building_placed(_id: String, _cost: int, bonus: int, cost_reduction: int) -> void:
 	_passive_bonus_per_flight += bonus
 	_cost_reduction_per_flight += cost_reduction
+	_buildings_built += 1
+	if progression_manager:
+		progression_manager.add_xp(40)
+		progression_manager.check_build_achievements(_buildings_built)
+
+
+func _on_achievement_unlocked(title: String, reward: int) -> void:
+	if economy:
+		economy.add_revenue(reward)
+	if hud:
+		hud.show_achievement(title, reward)
 
 
 func _on_flight_completed(passenger_count: int, _default_reward: int) -> void:
@@ -133,6 +150,10 @@ func _on_flight_completed(passenger_count: int, _default_reward: int) -> void:
 	var cost: int = max(0, _active_flight.get("cost", 400) - _cost_reduction_per_flight)
 	if economy:
 		economy.record_flight_completion(passenger_count, reward, cost)
+	if progression_manager:
+		progression_manager.add_xp(50)
+		if economy:
+			progression_manager.check_flight_achievements(economy.flights_completed)
 	if flight_manager:
 		flight_manager.advance_schedule()
 
