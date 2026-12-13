@@ -4,6 +4,7 @@ signal launch_requested
 signal upgrade_requested
 signal build_selected(building_id: String)
 signal build_cancelled
+signal day_night_toggled
 
 @onready var cash_label: Label = $TopBar/HBox/CashLabel
 @onready var level_label: Label = $TopBar/HBox/LevelLabel
@@ -13,6 +14,7 @@ signal build_cancelled
 @onready var launch_button: Button = $BottomBar/LaunchButton
 @onready var upgrade_button: Button = $BottomBar/UpgradeButton
 @onready var build_button: Button = $BottomBar/BuildButton
+@onready var day_night_button: Button = $BottomBar/DayNightButton
 @onready var build_menu: PanelContainer = $BuildMenu
 @onready var build_list: HBoxContainer = $BuildMenu/VBox/BuildList
 @onready var build_hint: Label = $BuildHint
@@ -22,6 +24,7 @@ func _ready() -> void:
 	launch_button.pressed.connect(func() -> void: launch_requested.emit())
 	upgrade_button.pressed.connect(func() -> void: upgrade_requested.emit())
 	build_button.pressed.connect(_toggle_build_menu)
+	day_night_button.pressed.connect(func() -> void: day_night_toggled.emit())
 	build_menu.visible = false
 	build_hint.visible = false
 

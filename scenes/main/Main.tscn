@@ -19,6 +19,8 @@
 [ext_resource type="PackedScene" path="res://assets/models/batch03/Char_Security_Officer.glb" id="24_staff2"]
 [ext_resource type="PackedScene" path="res://assets/models/batch03/Char_Ground_Staff.glb" id="25_staff3"]
 [ext_resource type="Script" path="res://scripts/managers/ProgressionManager.gd" id="26_pm"]
+[ext_resource type="Script" path="res://scripts/managers/DayNightManager.gd" id="27_dn"]
+[ext_resource type="Script" path="res://scripts/managers/AudioManager.gd" id="28_am"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-007_Apron.glb" id="14_apron"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-004_Taxiway_Segment.glb" id="15_taxi"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/STR-005_Jet_Bridge.glb" id="16_bridge"]
@@ -156,7 +158,15 @@ economy = NodePath("../EconomyManager")
 [node name="ProgressionManager" type="Node" parent="."]
 script = ExtResource("26_pm")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "progression_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "fuel_tanker", "pushback_tug", "taxi_waypoints")]
+[node name="DayNightManager" type="Node" parent="." node_paths=PackedStringArray("sun", "world_env")]
+script = ExtResource("27_dn")
+sun = NodePath("../DirectionalLight3D")
+world_env = NodePath("../WorldEnvironment")
+
+[node name="AudioManager" type="Node" parent="."]
+script = ExtResource("28_am")
+
+[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "progression_manager", "day_night_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "fuel_tanker", "pushback_tug", "taxi_waypoints")]
 script = ExtResource("2_gm")
 passenger_scene = ExtResource("4_pax")
 aircraft = NodePath("../RegionalAircraft")
@@ -164,6 +174,7 @@ economy = NodePath("../EconomyManager")
 flight_manager = NodePath("../FlightManager")
 construction_manager = NodePath("../ConstructionManager")
 progression_manager = NodePath("../ProgressionManager")
+day_night_manager = NodePath("../DayNightManager")
 hud = NodePath("../HUD")
 spawn_point = NodePath("../SpawnPoint")
 checkin_point = NodePath("../CheckInPoint")

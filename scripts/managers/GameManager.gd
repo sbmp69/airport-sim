@@ -8,6 +8,7 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 @export var flight_manager: Node
 @export var construction_manager: Node
 @export var progression_manager: Node
+@export var day_night_manager: Node
 @export var hud: Control
 @export var spawn_point: Node3D
 @export var checkin_point: Node3D
@@ -55,6 +56,8 @@ func _init_connections() -> void:
 	if hud:
 		hud.launch_requested.connect(_on_launch_requested)
 		hud.upgrade_requested.connect(_on_upgrade_requested)
+		if day_night_manager:
+			hud.day_night_toggled.connect(day_night_manager.toggle_day_night)
 		if construction_manager:
 			hud.populate_build_menu(construction_manager.CATALOG)
 			hud.build_selected.connect(construction_manager.start_build)
