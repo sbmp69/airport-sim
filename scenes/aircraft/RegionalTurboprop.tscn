@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/batch01/ACR-001_Regional_Turboprop.glb" id="1_mesh"]
+[ext_resource type="Script" path="res://scripts/aircraft/RegionalAircraft.gd" id="2_script"]
+
+[node name="RegionalTurboprop" type="Node3D"]
+script = ExtResource("2_script")
+
+[node name="Model" parent="." instance=ExtResource("1_mesh")]
