@@ -6,6 +6,7 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 @export var aircraft: Node3D
 @export var economy: Node
 @export var flight_manager: Node
+@export var construction_manager: Node
 @export var hud: Control
 @export var spawn_point: Node3D
 @export var checkin_point: Node3D
@@ -15,6 +16,8 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 
 var terminal_level: int = 1
 var upgrade_cost: int = 10000
+var _passive_bonus_per_flight: int = 0
+var _cost_reduction_per_flight: int = 0
 var _pending_passengers: int = 0
 var _spawn_timer: float = 0.0
 var _passengers_to_spawn: int = 0
@@ -44,6 +47,11 @@ func _init_connections() -> void:
 	if hud:
 		hud.launch_requested.connect(_on_launch_requested)
 		hud.upgrade_requested.connect(_on_upgrade_requested)
+		if construction_manager:
+			hud.populate_build_menu(construction_manager.CATALOG)
+			hud.build_selected.connect(construction_manager.start_build)
+			construction_manager.build_mode_changed.connect(hud.set_build_mode)
+			construction_manager.building_placed.connect(_on_building_placed)
 
 
 func _process(delta: float) -> void:
@@ -109,9 +117,14 @@ func _on_passenger_boarded(_pax: Node3D) -> void:
 		aircraft.launch_flight(pts)
 
 
+func _on_building_placed(_id: String, _cost: int, bonus: int, cost_reduction: int) -> void:
+	_passive_bonus_per_flight += bonus
+	_cost_reduction_per_flight += cost_reduction
+
+
 func _on_flight_completed(passenger_count: int, _default_reward: int) -> void:
-	var reward: int = _active_flight.get("reward", 2500) + (terminal_level - 1) * 400
-	var cost: int = _active_flight.get("cost", 400)
+	var reward: int = _active_flight.get("reward", 2500) + (terminal_level - 1) * 400 + _passive_bonus_per_flight
+	var cost: int = max(0, _active_flight.get("cost", 400) - _cost_reduction_per_flight)
 	if economy:
 		economy.record_flight_completion(passenger_count, reward, cost)
 	if flight_manager:

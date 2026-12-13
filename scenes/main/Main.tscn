@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" path="res://assets/models/batch02/VEH-008_Aircraft_Fuel_Tanker.glb" id="11_fuel"]
 [ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Trees.glb" id="12_trees"]
 [ext_resource type="Script" path="res://scripts/managers/FlightManager.gd" id="13_fm"]
+[ext_resource type="Script" path="res://scripts/managers/ConstructionManager.gd" id="21_cm"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-007_Apron.glb" id="14_apron"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-004_Taxiway_Segment.glb" id="15_taxi"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/STR-005_Jet_Bridge.glb" id="16_bridge"]
@@ -131,12 +132,18 @@ script = ExtResource("1_econ")
 [node name="FlightManager" type="Node" parent="."]
 script = ExtResource("13_fm")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "taxi_waypoints")]
+[node name="ConstructionManager" type="Node" parent="." node_paths=PackedStringArray("camera", "economy")]
+script = ExtResource("21_cm")
+camera = NodePath("../IsometricCamera")
+economy = NodePath("../EconomyManager")
+
+[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "taxi_waypoints")]
 script = ExtResource("2_gm")
 passenger_scene = ExtResource("4_pax")
 aircraft = NodePath("../RegionalAircraft")
 economy = NodePath("../EconomyManager")
 flight_manager = NodePath("../FlightManager")
+construction_manager = NodePath("../ConstructionManager")
 hud = NodePath("../HUD")
 spawn_point = NodePath("../SpawnPoint")
 checkin_point = NodePath("../CheckInPoint")
