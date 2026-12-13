@@ -1,0 +1,616 @@
+{
+  "pack_name": "AirportEmpire_Batch05_AssetPack",
+  "batch_id": "05",
+  "theme": "Advanced Airport Operations",
+  "godot_target_version": "4.8",
+  "coordinate_system": "Right-Handed Y-Up, 1 Unit = 1.0 Meter, Floor Origin = (0, 0, 0), Forward = +Z",
+  "total_assets": 30,
+  "textures": [
+    "Assets/Textures/T_AirportBatch05_Albedo_Detail.png",
+    "Assets/Textures/T_AirportBatch05_Roughness.png",
+    "Assets/Textures/T_AirportBatch05_Metallic.png",
+    "Assets/Textures/T_AirportBatch05_Normal.png"
+  ],
+  "assets": [
+    {
+      "id": "01",
+      "code": "Veh_Water_Service_Truck",
+      "display_name": "Water Service Truck",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Water_Service_Truck.blend",
+      "glb_path": "Assets/GLB/Veh_Water_Service_Truck.glb",
+      "dimensions_meters": {
+        "width_x": 2.714,
+        "height_y": 2.43,
+        "depth_z": 6.943
+      },
+      "mesh_stats": {
+        "sub_parts": 11,
+        "vertices": 550,
+        "triangles": 336
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "02",
+      "code": "Veh_Lavatory_Service_Truck",
+      "display_name": "Lavatory Service Truck",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Lavatory_Service_Truck.blend",
+      "glb_path": "Assets/GLB/Veh_Lavatory_Service_Truck.glb",
+      "dimensions_meters": {
+        "width_x": 2.714,
+        "height_y": 2.38,
+        "depth_z": 6.618
+      },
+      "mesh_stats": {
+        "sub_parts": 11,
+        "vertices": 624,
+        "triangles": 388
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "03",
+      "code": "Veh_Cargo_Loader",
+      "display_name": "Cargo Loader",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Cargo_Loader.blend",
+      "glb_path": "Assets/GLB/Veh_Cargo_Loader.glb",
+      "dimensions_meters": {
+        "width_x": 3.28,
+        "height_y": 3.41,
+        "depth_z": 8.4
+      },
+      "mesh_stats": {
+        "sub_parts": 10,
+        "vertices": 440,
+        "triangles": 264
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "04",
+      "code": "Veh_Aircraft_Maintenance_Truck",
+      "display_name": "Aircraft Maintenance Truck",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Aircraft_Maintenance_Truck.blend",
+      "glb_path": "Assets/GLB/Veh_Aircraft_Maintenance_Truck.glb",
+      "dimensions_meters": {
+        "width_x": 2.806,
+        "height_y": 3.59,
+        "depth_z": 7.088
+      },
+      "mesh_stats": {
+        "sub_parts": 12,
+        "vertices": 574,
+        "triangles": 348
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "05",
+      "code": "Veh_Deicing_Truck",
+      "display_name": "De-icing Truck",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Deicing_Truck.blend",
+      "glb_path": "Assets/GLB/Veh_Deicing_Truck.glb",
+      "dimensions_meters": {
+        "width_x": 2.898,
+        "height_y": 4.325,
+        "depth_z": 8.124
+      },
+      "mesh_stats": {
+        "sub_parts": 12,
+        "vertices": 624,
+        "triangles": 384
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "06",
+      "code": "Veh_Airport_Ambulance",
+      "display_name": "Airport Ambulance",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Airport_Ambulance.blend",
+      "glb_path": "Assets/GLB/Veh_Airport_Ambulance.glb",
+      "dimensions_meters": {
+        "width_x": 2.582,
+        "height_y": 2.83,
+        "depth_z": 6.089
+      },
+      "mesh_stats": {
+        "sub_parts": 11,
+        "vertices": 550,
+        "triangles": 336
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "07",
+      "code": "Veh_Airport_Police_Vehicle",
+      "display_name": "Airport Police Vehicle",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Airport_Police_Vehicle.blend",
+      "glb_path": "Assets/GLB/Veh_Airport_Police_Vehicle.glb",
+      "dimensions_meters": {
+        "width_x": 2.2,
+        "height_y": 1.75,
+        "depth_z": 4.95
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 392,
+        "triangles": 240
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "08",
+      "code": "Veh_Aircraft_Catering_Lift",
+      "display_name": "Aircraft Catering Lift Truck",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Aircraft_Catering_Lift.blend",
+      "glb_path": "Assets/GLB/Veh_Aircraft_Catering_Lift.glb",
+      "dimensions_meters": {
+        "width_x": 2.852,
+        "height_y": 4.525,
+        "depth_z": 8.338
+      },
+      "mesh_stats": {
+        "sub_parts": 12,
+        "vertices": 574,
+        "triangles": 348
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "09",
+      "code": "Veh_Passenger_Shuttle_Van",
+      "display_name": "Passenger Shuttle Van",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Passenger_Shuttle_Van.blend",
+      "glb_path": "Assets/GLB/Veh_Passenger_Shuttle_Van.glb",
+      "dimensions_meters": {
+        "width_x": 2.44,
+        "height_y": 2.69,
+        "depth_z": 6.9
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 392,
+        "triangles": 240
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "10",
+      "code": "Veh_Airport_Operations_Vehicle",
+      "display_name": "Airport Operations Vehicle",
+      "category": "Vehicles",
+      "blend_path": "Assets/Blender/Veh_Airport_Operations_Vehicle.blend",
+      "glb_path": "Assets/GLB/Veh_Airport_Operations_Vehicle.glb",
+      "dimensions_meters": {
+        "width_x": 2.28,
+        "height_y": 2.01,
+        "depth_z": 5.2
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 392,
+        "triangles": 240
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "11",
+      "code": "Infra_Runway_Threshold_Markings",
+      "display_name": "Runway Threshold Markings",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Runway_Threshold_Markings.blend",
+      "glb_path": "Assets/GLB/Infra_Runway_Threshold_Markings.glb",
+      "dimensions_meters": {
+        "width_x": 30.0,
+        "height_y": 0.06,
+        "depth_z": 36.0
+      },
+      "mesh_stats": {
+        "sub_parts": 11,
+        "vertices": 264,
+        "triangles": 132
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "12",
+      "code": "Infra_Runway_Centerline_Lights",
+      "display_name": "Runway Centerline Lights",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Runway_Centerline_Lights.blend",
+      "glb_path": "Assets/GLB/Infra_Runway_Centerline_Lights.glb",
+      "dimensions_meters": {
+        "width_x": 0.44,
+        "height_y": 0.06,
+        "depth_z": 12.44
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 294,
+        "triangles": 180
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "13",
+      "code": "Infra_Runway_Edge_Lights",
+      "display_name": "Runway Edge Lights",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Runway_Edge_Lights.blend",
+      "glb_path": "Assets/GLB/Infra_Runway_Edge_Lights.glb",
+      "dimensions_meters": {
+        "width_x": 0.4,
+        "height_y": 0.48,
+        "depth_z": 12.4
+      },
+      "mesh_stats": {
+        "sub_parts": 9,
+        "vertices": 630,
+        "triangles": 408
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "14",
+      "code": "Infra_Taxiway_Intersection",
+      "display_name": "Taxiway Intersection",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Taxiway_Intersection.blend",
+      "glb_path": "Assets/GLB/Infra_Taxiway_Intersection.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 0.045,
+        "depth_z": 24.0
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "15",
+      "code": "Infra_Holding_Position_Markings",
+      "display_name": "Holding Position Markings",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Holding_Position_Markings.blend",
+      "glb_path": "Assets/GLB/Infra_Holding_Position_Markings.glb",
+      "dimensions_meters": {
+        "width_x": 23.4,
+        "height_y": 0.655,
+        "depth_z": 4.5
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "16",
+      "code": "Infra_Aircraft_Deicing_Pad",
+      "display_name": "Aircraft De-icing Pad",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Aircraft_Deicing_Pad.blend",
+      "glb_path": "Assets/GLB/Infra_Aircraft_Deicing_Pad.glb",
+      "dimensions_meters": {
+        "width_x": 42.0,
+        "height_y": 2.25,
+        "depth_z": 46.0
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "17",
+      "code": "Infra_Cargo_Apron",
+      "display_name": "Cargo Apron",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Cargo_Apron.blend",
+      "glb_path": "Assets/GLB/Infra_Cargo_Apron.glb",
+      "dimensions_meters": {
+        "width_x": 48.0,
+        "height_y": 0.095,
+        "depth_z": 44.0
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "18",
+      "code": "Infra_Remote_Aircraft_Stand",
+      "display_name": "Remote Aircraft Stand",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Remote_Aircraft_Stand.blend",
+      "glb_path": "Assets/GLB/Infra_Remote_Aircraft_Stand.glb",
+      "dimensions_meters": {
+        "width_x": 40.0,
+        "height_y": 4.15,
+        "depth_z": 44.0
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "19",
+      "code": "Infra_Airport_Perimeter_Fence",
+      "display_name": "Airport Perimeter Fence",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Airport_Perimeter_Fence.blend",
+      "glb_path": "Assets/GLB/Infra_Airport_Perimeter_Fence.glb",
+      "dimensions_meters": {
+        "width_x": 6.0,
+        "height_y": 2.84,
+        "depth_z": 0.367
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 306,
+        "triangles": 180
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "20",
+      "code": "Infra_Airport_Service_Road",
+      "display_name": "Airport Service Road",
+      "category": "Airport_Infrastructure",
+      "blend_path": "Assets/Blender/Infra_Airport_Service_Road.blend",
+      "glb_path": "Assets/GLB/Infra_Airport_Service_Road.glb",
+      "dimensions_meters": {
+        "width_x": 8.0,
+        "height_y": 0.055,
+        "depth_z": 16.0
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "21",
+      "code": "Equip_Traffic_Cones",
+      "display_name": "Traffic Cones",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Traffic_Cones.blend",
+      "glb_path": "Assets/GLB/Equip_Traffic_Cones.glb",
+      "dimensions_meters": {
+        "width_x": 1.48,
+        "height_y": 0.74,
+        "depth_z": 0.38
+      },
+      "mesh_stats": {
+        "sub_parts": 9,
+        "vertices": 516,
+        "triangles": 324
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "22",
+      "code": "Equip_Safety_Barriers",
+      "display_name": "Safety Barriers",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Safety_Barriers.blend",
+      "glb_path": "Assets/GLB/Equip_Safety_Barriers.glb",
+      "dimensions_meters": {
+        "width_x": 4.12,
+        "height_y": 0.97,
+        "depth_z": 0.56
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "23",
+      "code": "Equip_Ground_Marshall_Wands",
+      "display_name": "Ground Marshall Wands",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Ground_Marshall_Wands.blend",
+      "glb_path": "Assets/GLB/Equip_Ground_Marshall_Wands.glb",
+      "dimensions_meters": {
+        "width_x": 0.336,
+        "height_y": 0.585,
+        "depth_z": 0.053
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 372,
+        "triangles": 240
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "24",
+      "code": "Equip_Baggage_Containers",
+      "display_name": "Baggage Containers",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Baggage_Containers.blend",
+      "glb_path": "Assets/GLB/Equip_Baggage_Containers.glb",
+      "dimensions_meters": {
+        "width_x": 3.4,
+        "height_y": 1.62,
+        "depth_z": 1.565
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "25",
+      "code": "Equip_Cargo_Pallets",
+      "display_name": "Cargo Pallets",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Cargo_Pallets.blend",
+      "glb_path": "Assets/GLB/Equip_Cargo_Pallets.glb",
+      "dimensions_meters": {
+        "width_x": 3.22,
+        "height_y": 1.55,
+        "depth_z": 2.48
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "26",
+      "code": "Equip_Aircraft_Wheel_Chocks",
+      "display_name": "Aircraft Wheel Chocks",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Aircraft_Wheel_Chocks.blend",
+      "glb_path": "Assets/GLB/Equip_Aircraft_Wheel_Chocks.glb",
+      "dimensions_meters": {
+        "width_x": 0.755,
+        "height_y": 0.22,
+        "depth_z": 0.65
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "27",
+      "code": "Equip_Fire_Extinguishers",
+      "display_name": "Fire Extinguishers",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Fire_Extinguishers.blend",
+      "glb_path": "Assets/GLB/Equip_Fire_Extinguishers.glb",
+      "dimensions_meters": {
+        "width_x": 0.86,
+        "height_y": 1.04,
+        "depth_z": 0.48
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 356,
+        "triangles": 224
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "28",
+      "code": "Equip_Ground_Power_Unit",
+      "display_name": "Ground Power Unit",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Ground_Power_Unit.blend",
+      "glb_path": "Assets/GLB/Equip_Ground_Power_Unit.glb",
+      "dimensions_meters": {
+        "width_x": 1.8,
+        "height_y": 1.49,
+        "depth_z": 3.15
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 392,
+        "triangles": 240
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "29",
+      "code": "Equip_Aircraft_AC_Unit",
+      "display_name": "Aircraft Air Conditioning Unit",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Aircraft_AC_Unit.blend",
+      "glb_path": "Assets/GLB/Equip_Aircraft_AC_Unit.glb",
+      "dimensions_meters": {
+        "width_x": 1.98,
+        "height_y": 1.81,
+        "depth_z": 3.406
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 454,
+        "triangles": 284
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "30",
+      "code": "Equip_Aircraft_Tow_Bar",
+      "display_name": "Aircraft Tow Bar",
+      "category": "Operational_Equipment",
+      "blend_path": "Assets/Blender/Equip_Aircraft_Tow_Bar.blend",
+      "glb_path": "Assets/GLB/Equip_Aircraft_Tow_Bar.glb",
+      "dimensions_meters": {
+        "width_x": 0.72,
+        "height_y": 0.36,
+        "depth_z": 4.28
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 394,
+        "triangles": 252
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    }
+  ]
+}

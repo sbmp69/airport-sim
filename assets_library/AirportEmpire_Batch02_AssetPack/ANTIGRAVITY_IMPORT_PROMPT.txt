@@ -1,0 +1,17 @@
+ANTIGRAVITY — IMPORT AIRPORT EMPIRE BATCH 02 VEHICLES
+
+Import the supplied Batch 02 GLB files into the existing Godot 4.8 project.
+Do not regenerate or replace the supplied models.
+
+1. Copy the GLBs into res://assets/3d/vehicles/.
+2. Create reusable PackedScenes under res://scenes/assets/vehicles/.
+3. Preserve source mesh names and materials.
+4. Inspect vehicle orientation, scale, wheel positions, pivots and bounds.
+5. Create a vehicle preview scene showing all 10 assets with labels.
+6. Add basic collision shapes only where needed; do not use detailed mesh collision for moving vehicles.
+7. Keep each vehicle as a static display asset until its movement controller is implemented.
+8. Do not claim steering, wheel rotation, vehicle pathfinding or aircraft servicing works unless implemented and tested.
+9. Update ASSET_CATALOG.md with exact paths and import status.
+10. Run the project and inspect the preview scene; report any issues.
+
+Assets: pushback tug, baggage tractor, baggage cart train, belt loader, passenger bus, boarding stairs, catering truck, fuel tanker, airport fire truck and service van.

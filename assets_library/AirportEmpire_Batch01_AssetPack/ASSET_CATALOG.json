@@ -1,0 +1,93 @@
+[
+  {
+    "file": "ACR-001_Regional_Turboprop.glb",
+    "format": "glb",
+    "geometry_count": 38,
+    "approx_triangles": 1956,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "GRD-001_Runway_Segment.glb",
+    "format": "glb",
+    "geometry_count": 18,
+    "approx_triangles": 216,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "GRD-004_Taxiway_Segment.glb",
+    "format": "glb",
+    "geometry_count": 4,
+    "approx_triangles": 48,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "GRD-007_Apron.glb",
+    "format": "glb",
+    "geometry_count": 9,
+    "approx_triangles": 108,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "GRD-008_Aircraft_Parking_Stand.glb",
+    "format": "glb",
+    "geometry_count": 5,
+    "approx_triangles": 60,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "GRD-009_Airport_Light.glb",
+    "format": "glb",
+    "geometry_count": 3,
+    "approx_triangles": 132,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "INT-001_Checkin_Counter.glb",
+    "format": "glb",
+    "geometry_count": 4,
+    "approx_triangles": 48,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "INT-005_Boarding_Gate_Desk.glb",
+    "format": "glb",
+    "geometry_count": 4,
+    "approx_triangles": 48,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "INT-006_Terminal_Seating_Row.glb",
+    "format": "glb",
+    "geometry_count": 16,
+    "approx_triangles": 352,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "PRP-015_Windsock.glb",
+    "format": "glb",
+    "geometry_count": 3,
+    "approx_triangles": 96,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "STR-001_Main_Terminal.glb",
+    "format": "glb",
+    "geometry_count": 16,
+    "approx_triangles": 192,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "STR-004_Control_Tower.glb",
+    "format": "glb",
+    "geometry_count": 7,
+    "approx_triangles": 120,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  },
+  {
+    "file": "STR-005_Jet_Bridge.glb",
+    "format": "glb",
+    "geometry_count": 5,
+    "approx_triangles": 60,
+    "status": "Generated; requires visual inspection in Blender/Godot"
+  }
+]

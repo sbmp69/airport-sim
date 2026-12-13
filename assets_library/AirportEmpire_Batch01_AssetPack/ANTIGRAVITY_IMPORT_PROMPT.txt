@@ -1,0 +1,18 @@
+ANTIGRAVITY — IMPORT AIRPORT EMPIRE BATCH 01 ASSETS
+
+Import the supplied AirportEmpire_Batch01/glb assets into the existing Godot 4.8 project.
+Do not regenerate or replace the supplied models.
+
+1. Copy GLBs into res://assets/3d/ using category subfolders:
+   buildings, aircraft, ground, terminal, props.
+2. Let Godot import each GLB. Inspect every model in the editor.
+3. Create reusable PackedScenes for each asset under res://scenes/assets/.
+4. Preserve mesh names and materials. Do not apply destructive changes to source GLBs.
+5. Verify orientation, scale, pivots, visible materials and bounds. Report any asset requiring correction.
+6. Create a preview scene that displays all assets with labels.
+7. Create a simple regional-airport blockout using the runway, taxiway, apron, stand, terminal, tower and jet bridge.
+8. Do not assume aircraft movement or passenger gameplay is implemented by these static models.
+9. Update ASSET_CATALOG.md with exact imported paths and verification status.
+10. Do not claim success until the project opens and the preview scene has been inspected.
+
+Important: These are first-pass procedural stylized assets. Check the aircraft geometry and all object orientations in Godot before gameplay integration.

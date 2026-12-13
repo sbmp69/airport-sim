@@ -1,0 +1,11 @@
+IMPORT TASK: AirportEmpire_Batch03_AssetPack (Terminal Interiors & Airport People)
+
+1. Parse `Godot/Asset_Catalog.json` and verify all 22 assets exist in `Assets/GLB/` (`Char_General_Passenger.glb` through `Equip_Staff_Workstation.glb`).
+2. Import all 22 `.glb` models into the Godot 4.8 project under `res://assets/airport_empire/batch_03/` using 1.0m metric scale, Y-up orientation, and floor-level (`Y = 0.0`) origin pivots.
+3. Configure Character nodes (`Char_*`, 12 assets):
+   - Root class: `CharacterBody3D` with `CapsuleShape3D` (`radius = 0.26m`, `height = 1.75m`).
+   - Preserve hierarchical anatomical sub-meshes (`Pelvis`, `Torso_Lower`, `Torso_Chest`, `Head`, `UpperArm_L/R`, `Forearm_L/R`, `Thigh_L/R`, `Shin_L/R`, `Foot_L/R`) for `Skeleton3D` retargeting and `BoneAttachment3D` prop sockets.
+4. Configure Terminal Equipment nodes (`Equip_*`, 10 assets):
+   - Root class: `StaticBody3D` (or `AnimatableBody3D` for `Equip_Baggage_Claim_Carousel` and `Equip_Baggage_Conveyor`).
+   - Generate convex collision shapes on structural bases and bind PBR textures from `Assets/Textures/` (`T_AirportBatch03_Roughness.png`, `T_AirportBatch03_Metallic.png`, `T_AirportBatch03_Normal.png`).
+5. Arrange a validation terminal concourse test scene placing Check-in Counters, Security Scanners, Metal Detectors, Immigration Counters, Flight Info Displays, Seating Clusters, and Baggage Carousels at realistic ergonomic clearances alongside the 12 Airport People characters.

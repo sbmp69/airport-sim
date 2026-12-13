@@ -1,0 +1,14 @@
+IMPORT TASK: AirportEmpire_Batch04_AssetPack (Airport Expansion & Commercial Facilities)
+
+1. Load `Godot/Asset_Catalog.json` and validate all 25 `.glb` files in `Assets/GLB/` (`Bldg_Secondary_Terminal.glb` through `Air_Business_Jet.glb`).
+2. Import all 25 models into Godot 4.8 under `res://assets/airport_empire/batch_04/` at 1.0m metric scale, Y-up orientation, and ground-level (`Y = 0.0`) origin pivots.
+3. Configure Buildings (`Bldg_*`, 10 assets):
+   - Root node: `StaticBody3D` with static trimesh/convex collisions on slabs, walls, and parking decks.
+   - Align jetbridge connectors (`Bldg_Secondary_Terminal`, `Bldg_International_Terminal`) with airside apron stands.
+4. Configure Commercial Facilities (`Comm_*`, 10 assets):
+   - Root node: `StaticBody3D` with convex box colliders snapped to a `0.5m` terminal concourse grid.
+   - Place `Comm_Restaurant_Seating_Set` clusters adjacent to `Comm_Coffee_Shop`, `Comm_Fast_Food_Restaurant`, and `Comm_Airport_Restaurant`.
+5. Configure Aircraft (`Air_*`, 5 assets):
+   - Root node: `AnimatableBody3D` or `CharacterBody3D` oriented with nose toward `+Z` and wheels resting at `Y = 0.0`.
+   - Assign aircraft stand clearances matching wingspans (`19.5m` Business Jet up to `64.5m` Cargo Aircraft).
+6. Bind shared PBR textures from `Assets/Textures/` (`T_AirportBatch04_Roughness.png`, `T_AirportBatch04_Metallic.png`, `T_AirportBatch04_Normal.png`) across material slots and generate a playable expansion showcase scene.

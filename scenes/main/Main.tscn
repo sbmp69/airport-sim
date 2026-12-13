@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3]
+[gd_scene load_steps=26 format=3]
 
 [ext_resource type="Script" path="res://scripts/managers/EconomyManager.gd" id="1_econ"]
 [ext_resource type="Script" path="res://scripts/managers/GameManager.gd" id="2_gm"]
@@ -12,6 +12,14 @@
 [ext_resource type="PackedScene" path="res://assets/models/batch02/VEH-001_Pushback_Tug.glb" id="10_tug"]
 [ext_resource type="PackedScene" path="res://assets/models/batch02/VEH-008_Aircraft_Fuel_Tanker.glb" id="11_fuel"]
 [ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Trees.glb" id="12_trees"]
+[ext_resource type="Script" path="res://scripts/managers/FlightManager.gd" id="13_fm"]
+[ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-007_Apron.glb" id="14_apron"]
+[ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-004_Taxiway_Segment.glb" id="15_taxi"]
+[ext_resource type="PackedScene" path="res://assets/models/batch01/STR-005_Jet_Bridge.glb" id="16_bridge"]
+[ext_resource type="PackedScene" path="res://assets/models/batch01/PRP-015_Windsock.glb" id="17_wind"]
+[ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Airport_Road_Network.glb" id="18_road"]
+[ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Parking_Lot_Environment.glb" id="19_park"]
+[ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Mountain_Background.glb" id="20_mtn"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_day"]
 sky_top_color = Color(0.24, 0.56, 0.92, 1)
@@ -29,13 +37,7 @@ ambient_light_source = 3
 albedo_color = Color(0.36, 0.68, 0.24, 1)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
-size = Vector2(160, 160)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_asphalt"]
-albedo_color = Color(0.18, 0.2, 0.23, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_apron"]
-size = Vector3(28, 0.1, 26)
+size = Vector2(200, 200)
 
 [node name="Main" type="Node3D"]
 
@@ -54,10 +56,11 @@ script = ExtResource("3_cam")
 material_override = SubResource("StandardMaterial3D_grass")
 mesh = SubResource("PlaneMesh_ground")
 
-[node name="Apron" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.05, 0)
-material_override = SubResource("StandardMaterial3D_asphalt")
-mesh = SubResource("BoxMesh_apron")
+[node name="ApronModel" parent="." instance=ExtResource("14_apron")]
+transform = Transform3D(1.5, 0, 0, 0, 1, 0, 0, 0, 1.5, 6, 0.02, 0)
+
+[node name="Taxiway1" parent="." instance=ExtResource("15_taxi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.02, 14)
 
 [node name="Runway1" parent="." instance=ExtResource("9_rwy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0.05, -20)
@@ -71,14 +74,29 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0.05, 20)
 [node name="MainTerminal" parent="." instance=ExtResource("7_term")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
 
+[node name="JetBridge" parent="." instance=ExtResource("16_bridge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
 [node name="ControlTower" parent="." instance=ExtResource("8_tower")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -16)
+
+[node name="Windsock" parent="." instance=ExtResource("17_wind")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -14)
 
 [node name="PushbackTug" parent="." instance=ExtResource("10_tug")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.1, -6)
 
 [node name="FuelTanker" parent="." instance=ExtResource("11_fuel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.1, 7)
+
+[node name="RoadNetwork" parent="." instance=ExtResource("18_road")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0.02, 0)
+
+[node name="ParkingLot" parent="." instance=ExtResource("19_park")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0.02, 16)
+
+[node name="Mountains" parent="." instance=ExtResource("20_mtn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, -60)
 
 [node name="Trees1" parent="." instance=ExtResource("12_trees")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -20)
@@ -87,7 +105,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -20)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 18)
 
 [node name="SpawnPoint" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 6)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 8)
+
+[node name="CheckInPoint" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 4)
+
+[node name="SecurityPoint" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 2)
 
 [node name="BoardingPoint" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
@@ -104,13 +128,19 @@ transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 4, 0.1
 [node name="EconomyManager" type="Node" parent="."]
 script = ExtResource("1_econ")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "hud", "spawn_point", "boarding_point", "taxi_waypoints")]
+[node name="FlightManager" type="Node" parent="."]
+script = ExtResource("13_fm")
+
+[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "taxi_waypoints")]
 script = ExtResource("2_gm")
 passenger_scene = ExtResource("4_pax")
 aircraft = NodePath("../RegionalAircraft")
 economy = NodePath("../EconomyManager")
+flight_manager = NodePath("../FlightManager")
 hud = NodePath("../HUD")
 spawn_point = NodePath("../SpawnPoint")
+checkin_point = NodePath("../CheckInPoint")
+security_point = NodePath("../SecurityPoint")
 boarding_point = NodePath("../BoardingPoint")
 taxi_waypoints = [NodePath("../Waypoint1"), NodePath("../Waypoint2")]
 

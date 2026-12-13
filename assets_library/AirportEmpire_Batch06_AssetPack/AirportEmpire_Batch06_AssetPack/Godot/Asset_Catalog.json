@@ -1,0 +1,695 @@
+{
+  "pack_name": "AirportEmpire_Batch06_AssetPack",
+  "batch_id": "06",
+  "theme": "Environment, Decorations and UI Assets",
+  "godot_target_version": "4.8",
+  "coordinate_system": "Right-Handed Y-Up, 1 Unit = 1.0 Meter, Floor Origin = (0, 0, 0), Forward = +Z",
+  "total_3d_objects": 25,
+  "total_ui_icons": 16,
+  "textures": [
+    "Assets/Textures/T_AirportBatch06_Albedo_Detail.png",
+    "Assets/Textures/T_AirportBatch06_Roughness.png",
+    "Assets/Textures/T_AirportBatch06_Metallic.png",
+    "Assets/Textures/T_AirportBatch06_Normal.png"
+  ],
+  "assets_3d": [
+    {
+      "id": "01",
+      "code": "Env_Grass_Terrain",
+      "display_name": "Grass Terrain",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Grass_Terrain.blend",
+      "glb_path": "Assets/GLB/Env_Grass_Terrain.glb",
+      "dimensions_meters": {
+        "width_x": 20.0,
+        "height_y": 0.175,
+        "depth_z": 20.0
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "02",
+      "code": "Env_Airport_Boundary_Terrain",
+      "display_name": "Airport Boundary Terrain",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Airport_Boundary_Terrain.blend",
+      "glb_path": "Assets/GLB/Env_Airport_Boundary_Terrain.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 2.35,
+        "depth_z": 20.0
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "03",
+      "code": "Env_Trees",
+      "display_name": "Trees",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Trees.blend",
+      "glb_path": "Assets/GLB/Env_Trees.glb",
+      "dimensions_meters": {
+        "width_x": 7.2,
+        "height_y": 5.7,
+        "depth_z": 3.5
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 416,
+        "triangles": 256
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "04",
+      "code": "Env_Bushes",
+      "display_name": "Bushes",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Bushes.blend",
+      "glb_path": "Assets/GLB/Env_Bushes.glb",
+      "dimensions_meters": {
+        "width_x": 3.33,
+        "height_y": 1.094,
+        "depth_z": 1.251
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 270,
+        "triangles": 168
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "05",
+      "code": "Env_Decorative_Plants",
+      "display_name": "Decorative Plants",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Decorative_Plants.blend",
+      "glb_path": "Assets/GLB/Env_Decorative_Plants.glb",
+      "dimensions_meters": {
+        "width_x": 2.42,
+        "height_y": 1.46,
+        "depth_z": 0.875
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 502,
+        "triangles": 312
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "06",
+      "code": "Env_Water_Body",
+      "display_name": "Water Body",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Water_Body.blend",
+      "glb_path": "Assets/GLB/Env_Water_Body.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 0.35,
+        "depth_z": 18.1
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "07",
+      "code": "Env_Mountain_Background",
+      "display_name": "Mountain Background",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Mountain_Background.blend",
+      "glb_path": "Assets/GLB/Env_Mountain_Background.glb",
+      "dimensions_meters": {
+        "width_x": 61.5,
+        "height_y": 24.6,
+        "depth_z": 27.5
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 189,
+        "triangles": 92
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "08",
+      "code": "Env_City_Skyline",
+      "display_name": "City Skyline",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_City_Skyline.blend",
+      "glb_path": "Assets/GLB/Env_City_Skyline.glb",
+      "dimensions_meters": {
+        "width_x": 52.0,
+        "height_y": 33.2,
+        "depth_z": 18.0
+      },
+      "mesh_stats": {
+        "sub_parts": 12,
+        "vertices": 314,
+        "triangles": 164
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "09",
+      "code": "Env_Parking_Lot_Environment",
+      "display_name": "Parking Lot Environment",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Parking_Lot_Environment.blend",
+      "glb_path": "Assets/GLB/Env_Parking_Lot_Environment.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 3.21,
+        "depth_z": 18.0
+      },
+      "mesh_stats": {
+        "sub_parts": 17,
+        "vertices": 408,
+        "triangles": 204
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "10",
+      "code": "Env_Airport_Road_Network",
+      "display_name": "Airport Road Network",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Airport_Road_Network.blend",
+      "glb_path": "Assets/GLB/Env_Airport_Road_Network.glb",
+      "dimensions_meters": {
+        "width_x": 20.0,
+        "height_y": 0.17,
+        "depth_z": 20.0
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "11",
+      "code": "Env_Streetlights",
+      "display_name": "Streetlights",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Streetlights.blend",
+      "glb_path": "Assets/GLB/Env_Streetlights.glb",
+      "dimensions_meters": {
+        "width_x": 3.68,
+        "height_y": 6.41,
+        "depth_z": 1.768
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 344,
+        "triangles": 208
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "12",
+      "code": "Env_Weather_Cloud_Visuals",
+      "display_name": "Weather/Cloud Visuals",
+      "category": "Environment",
+      "blend_path": "Assets/Blender/Env_Weather_Cloud_Visuals.blend",
+      "glb_path": "Assets/GLB/Env_Weather_Cloud_Visuals.glb",
+      "dimensions_meters": {
+        "width_x": 11.75,
+        "height_y": 2.32,
+        "depth_z": 4.75
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 242,
+        "triangles": 136
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "13",
+      "code": "Prop_Airport_Bins",
+      "display_name": "Airport Bins",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Airport_Bins.blend",
+      "glb_path": "Assets/GLB/Prop_Airport_Bins.glb",
+      "dimensions_meters": {
+        "width_x": 1.7,
+        "height_y": 1.05,
+        "depth_z": 0.5
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "14",
+      "code": "Prop_Passenger_Trolleys",
+      "display_name": "Passenger Trolleys",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Passenger_Trolleys.blend",
+      "glb_path": "Assets/GLB/Prop_Passenger_Trolleys.glb",
+      "dimensions_meters": {
+        "width_x": 1.4,
+        "height_y": 1.02,
+        "depth_z": 0.97
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "15",
+      "code": "Prop_Terminal_Benches",
+      "display_name": "Terminal Benches",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Terminal_Benches.blend",
+      "glb_path": "Assets/GLB/Prop_Terminal_Benches.glb",
+      "dimensions_meters": {
+        "width_x": 2.32,
+        "height_y": 0.84,
+        "depth_z": 0.56
+      },
+      "mesh_stats": {
+        "sub_parts": 15,
+        "vertices": 360,
+        "triangles": 180
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "16",
+      "code": "Prop_Airport_Clocks",
+      "display_name": "Airport Clocks",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Airport_Clocks.blend",
+      "glb_path": "Assets/GLB/Prop_Airport_Clocks.glb",
+      "dimensions_meters": {
+        "width_x": 1.12,
+        "height_y": 3.31,
+        "depth_z": 0.72
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 416,
+        "triangles": 268
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "17",
+      "code": "Prop_Directional_Signs",
+      "display_name": "Directional Signs",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Directional_Signs.blend",
+      "glb_path": "Assets/GLB/Prop_Directional_Signs.glb",
+      "dimensions_meters": {
+        "width_x": 2.55,
+        "height_y": 2.8,
+        "depth_z": 0.245
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 196,
+        "triangles": 116
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "18",
+      "code": "Prop_Airport_Flags",
+      "display_name": "Airport Flags",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Airport_Flags.blend",
+      "glb_path": "Assets/GLB/Prop_Airport_Flags.glb",
+      "dimensions_meters": {
+        "width_x": 2.74,
+        "height_y": 5.1,
+        "depth_z": 0.418
+      },
+      "mesh_stats": {
+        "sub_parts": 9,
+        "vertices": 444,
+        "triangles": 276
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "19",
+      "code": "Prop_Planters",
+      "display_name": "Planters",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Planters.blend",
+      "glb_path": "Assets/GLB/Prop_Planters.glb",
+      "dimensions_meters": {
+        "width_x": 2.26,
+        "height_y": 1.1,
+        "depth_z": 0.81
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 270,
+        "triangles": 168
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "20",
+      "code": "Prop_Advertising_Boards",
+      "display_name": "Advertising Boards",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Advertising_Boards.blend",
+      "glb_path": "Assets/GLB/Prop_Advertising_Boards.glb",
+      "dimensions_meters": {
+        "width_x": 1.45,
+        "height_y": 2.33,
+        "depth_z": 0.38
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "21",
+      "code": "Prop_Information_Signs",
+      "display_name": "Information Signs",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Information_Signs.blend",
+      "glb_path": "Assets/GLB/Prop_Information_Signs.glb",
+      "dimensions_meters": {
+        "width_x": 1.1,
+        "height_y": 2.13,
+        "depth_z": 0.35
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "22",
+      "code": "Prop_Queue_Barriers",
+      "display_name": "Queue Barriers",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Queue_Barriers.blend",
+      "glb_path": "Assets/GLB/Prop_Queue_Barriers.glb",
+      "dimensions_meters": {
+        "width_x": 2.46,
+        "height_y": 0.95,
+        "depth_z": 0.36
+      },
+      "mesh_stats": {
+        "sub_parts": 11,
+        "vertices": 642,
+        "triangles": 408
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "23",
+      "code": "Prop_Luggage_Suitcases",
+      "display_name": "Luggage Suitcases",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Luggage_Suitcases.blend",
+      "glb_path": "Assets/GLB/Prop_Luggage_Suitcases.glb",
+      "dimensions_meters": {
+        "width_x": 0.99,
+        "height_y": 0.92,
+        "depth_z": 0.34
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "24",
+      "code": "Prop_Luggage_Trolleys",
+      "display_name": "Luggage Trolleys",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Luggage_Trolleys.blend",
+      "glb_path": "Assets/GLB/Prop_Luggage_Trolleys.glb",
+      "dimensions_meters": {
+        "width_x": 0.72,
+        "height_y": 1.05,
+        "depth_z": 1.15
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 344,
+        "triangles": 208
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "25",
+      "code": "Prop_Airport_Baggage_Containers",
+      "display_name": "Airport Baggage Containers",
+      "category": "Airport_Props",
+      "blend_path": "Assets/Blender/Prop_Airport_Baggage_Containers.blend",
+      "glb_path": "Assets/GLB/Prop_Airport_Baggage_Containers.glb",
+      "dimensions_meters": {
+        "width_x": 3.4,
+        "height_y": 1.62,
+        "depth_z": 1.565
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    }
+  ],
+  "ui_icons": [
+    {
+      "id": "26",
+      "code": "UI_Cash",
+      "display_name": "Cash Icon",
+      "png_path": "Assets/UI/PNG/UI_Cash.png",
+      "svg_path": "Assets/UI/SVG/UI_Cash.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#10B981",
+      "accent_hex": "#FBBF24",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "27",
+      "code": "UI_Passenger",
+      "display_name": "Passenger Icon",
+      "png_path": "Assets/UI/PNG/UI_Passenger.png",
+      "svg_path": "Assets/UI/SVG/UI_Passenger.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#3B82F6",
+      "accent_hex": "#93C5FD",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "28",
+      "code": "UI_Aircraft",
+      "display_name": "Aircraft Icon",
+      "png_path": "Assets/UI/PNG/UI_Aircraft.png",
+      "svg_path": "Assets/UI/SVG/UI_Aircraft.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#0EA5E9",
+      "accent_hex": "#E0F2FE",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "29",
+      "code": "UI_Flights",
+      "display_name": "Flights Icon",
+      "png_path": "Assets/UI/PNG/UI_Flights.png",
+      "svg_path": "Assets/UI/SVG/UI_Flights.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#6366F1",
+      "accent_hex": "#C7D2FE",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "30",
+      "code": "UI_Construction",
+      "display_name": "Construction Icon",
+      "png_path": "Assets/UI/PNG/UI_Construction.png",
+      "svg_path": "Assets/UI/SVG/UI_Construction.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#F59E0B",
+      "accent_hex": "#FEF3C7",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "31",
+      "code": "UI_Staff",
+      "display_name": "Staff Icon",
+      "png_path": "Assets/UI/PNG/UI_Staff.png",
+      "svg_path": "Assets/UI/SVG/UI_Staff.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#14B8A6",
+      "accent_hex": "#CCFBF1",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "32",
+      "code": "UI_Upgrade",
+      "display_name": "Upgrade Icon",
+      "png_path": "Assets/UI/PNG/UI_Upgrade.png",
+      "svg_path": "Assets/UI/SVG/UI_Upgrade.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#8B5CF6",
+      "accent_hex": "#EDE9FE",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "33",
+      "code": "UI_Airline",
+      "display_name": "Airline Icon",
+      "png_path": "Assets/UI/PNG/UI_Airline.png",
+      "svg_path": "Assets/UI/SVG/UI_Airline.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#2563EB",
+      "accent_hex": "#FBBF24",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "34",
+      "code": "UI_Achievement",
+      "display_name": "Achievement Icon",
+      "png_path": "Assets/UI/PNG/UI_Achievement.png",
+      "svg_path": "Assets/UI/SVG/UI_Achievement.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#EAB308",
+      "accent_hex": "#FEF9C3",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "35",
+      "code": "UI_Shop",
+      "display_name": "Shop Icon",
+      "png_path": "Assets/UI/PNG/UI_Shop.png",
+      "svg_path": "Assets/UI/SVG/UI_Shop.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#EC4899",
+      "accent_hex": "#FCE7F3",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "36",
+      "code": "UI_Settings",
+      "display_name": "Settings Icon",
+      "png_path": "Assets/UI/PNG/UI_Settings.png",
+      "svg_path": "Assets/UI/SVG/UI_Settings.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#64748B",
+      "accent_hex": "#E2E8F0",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "37",
+      "code": "UI_Airport_Level",
+      "display_name": "Airport Level Icon",
+      "png_path": "Assets/UI/PNG/UI_Airport_Level.png",
+      "svg_path": "Assets/UI/SVG/UI_Airport_Level.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#0284C7",
+      "accent_hex": "#FDE047",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "38",
+      "code": "UI_Profit_Loss",
+      "display_name": "Profit/Loss Icon",
+      "png_path": "Assets/UI/PNG/UI_Profit_Loss.png",
+      "svg_path": "Assets/UI/SVG/UI_Profit_Loss.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#10B981",
+      "accent_hex": "#EF4444",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "39",
+      "code": "UI_Flight_Status",
+      "display_name": "Flight Status Icon",
+      "png_path": "Assets/UI/PNG/UI_Flight_Status.png",
+      "svg_path": "Assets/UI/SVG/UI_Flight_Status.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#06B6D4",
+      "accent_hex": "#22C55E",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "40",
+      "code": "UI_Notification",
+      "display_name": "Notification Icon",
+      "png_path": "Assets/UI/PNG/UI_Notification.png",
+      "svg_path": "Assets/UI/SVG/UI_Notification.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#F97316",
+      "accent_hex": "#EF4444",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "41",
+      "code": "UI_Mission",
+      "display_name": "Mission Icon",
+      "png_path": "Assets/UI/PNG/UI_Mission.png",
+      "svg_path": "Assets/UI/SVG/UI_Mission.svg",
+      "resolution": "512x512 RGBA",
+      "primary_hex": "#4F46E5",
+      "accent_hex": "#F59E0B",
+      "validation_status": "VALIDATED"
+    }
+  ]
+}

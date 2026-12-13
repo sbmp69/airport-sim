@@ -1,0 +1,62 @@
+[
+  {
+    "file": "VEH-001_Pushback_Tug.glb",
+    "geometry_count": 10,
+    "triangles": 264,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-002_Baggage_Tractor.glb",
+    "geometry_count": 8,
+    "triangles": 240,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-003_Baggage_Cart_Train.glb",
+    "geometry_count": 25,
+    "triangles": 732,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-004_Belt_Loader.glb",
+    "geometry_count": 12,
+    "triangles": 328,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-005_Airport_Passenger_Bus.glb",
+    "geometry_count": 10,
+    "triangles": 264,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-006_Passenger_Boarding_Stairs.glb",
+    "geometry_count": 19,
+    "triangles": 372,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-007_Catering_Truck.glb",
+    "geometry_count": 9,
+    "triangles": 252,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-008_Aircraft_Fuel_Tanker.glb",
+    "geometry_count": 10,
+    "triangles": 316,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-009_Airport_Fire_Truck.glb",
+    "geometry_count": 10,
+    "triangles": 292,
+    "status": "GLB generated; inspect in Blender/Godot"
+  },
+  {
+    "file": "VEH-010_Airport_Service_Van.glb",
+    "geometry_count": 8,
+    "triangles": 240,
+    "status": "GLB generated; inspect in Blender/Godot"
+  }
+]

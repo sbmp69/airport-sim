@@ -1,0 +1,8 @@
+IMPORT TASK: AirportEmpire_Batch06_AssetPack (Environment, Decorations & UI Assets)
+
+1. Parse `Godot/Asset_Catalog.json` and verify all 25 3D `.glb` assets (`Env_Grass_Terrain.glb` through `Prop_Airport_Baggage_Containers.glb`) and all 16 UI icons (`UI_Cash` through `UI_Mission` in both `Assets/UI/PNG/` and `Assets/UI/SVG/`).
+2. Import 3D Environment & Props into Godot 4.8 under `res://assets/airport_empire/batch_06/` at 1.0m metric scale, Y-up orientation, and ground-level (`Y = 0.0`) origin pivots:
+   - Tile `Env_Grass_Terrain`, `Env_Airport_Boundary_Terrain`, `Env_Airport_Road_Network`, and `Env_Parking_Lot_Environment` on a `20.0m` grid.
+   - Place `Env_Mountain_Background`, `Env_City_Skyline`, `Env_Water_Body`, and `Env_Weather_Cloud_Visuals` around the airport perimeter backdrop.
+   - Populate concourses and curbside zones with `Prop_Airport_Bins`, `Prop_Passenger_Trolleys`, `Prop_Terminal_Benches`, `Prop_Airport_Clocks`, `Prop_Directional_Signs`, `Prop_Airport_Flags`, `Prop_Planters`, `Prop_Advertising_Boards`, `Prop_Information_Signs`, `Prop_Queue_Barriers`, `Prop_Luggage_Suitcases`, `Prop_Luggage_Trolleys`, and `Prop_Airport_Baggage_Containers`.
+3. Import UI icons (`Assets/UI/PNG/*.png`) with 2D/UI lossless/mipmap presets and bind them to the mobile tycoon HUD (`Cash`, `Passenger`, `Aircraft`, `Flights`, `Construction`, `Staff`, `Upgrade`, `Airline`, `Achievement`, `Shop`, `Settings`, `Airport Level`, `Profit/Loss`, `Flight Status`, `Notification`, `Mission`).

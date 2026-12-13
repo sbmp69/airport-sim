@@ -26,9 +26,9 @@ corner_radius_top_left = 22
 corner_radius_top_right = 22
 corner_radius_bottom_right = 22
 corner_radius_bottom_left = 22
-content_margin_left = 28.0
+content_margin_left = 24.0
 content_margin_top = 14.0
-content_margin_right = 28.0
+content_margin_right = 24.0
 content_margin_bottom = 14.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
@@ -39,9 +39,9 @@ corner_radius_top_left = 22
 corner_radius_top_right = 22
 corner_radius_bottom_right = 22
 corner_radius_bottom_left = 22
-content_margin_left = 28.0
+content_margin_left = 24.0
 content_margin_top = 14.0
-content_margin_right = 28.0
+content_margin_right = 24.0
 content_margin_bottom = 14.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_disabled"]
@@ -50,9 +50,9 @@ corner_radius_top_left = 22
 corner_radius_top_right = 22
 corner_radius_bottom_right = 22
 corner_radius_bottom_left = 22
-content_margin_left = 28.0
+content_margin_left = 24.0
 content_margin_top = 14.0
-content_margin_right = 28.0
+content_margin_right = 24.0
 content_margin_bottom = 14.0
 
 [node name="HUD" type="Control"]
@@ -78,7 +78,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_pill")
 
 [node name="HBox" type="HBoxContainer" parent="TopBar"]
 layout_mode = 2
-theme_override_constants/separation = 36
+theme_override_constants/separation = 32
 alignment = 1
 
 [node name="CashLabel" type="Label" parent="TopBar/HBox"]
@@ -91,13 +91,30 @@ text = "Cash: $50,000"
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.96, 1, 1)
 theme_override_font_sizes/font_size = 18
-text = "Flights: 0 | Pax: 0"
+text = "Flights: 0 | Pax: 0 | Net: $0"
 
 [node name="StatusLabel" type="Label" parent="TopBar/HBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.84, 0.35, 1)
 theme_override_font_sizes/font_size = 18
 text = "Status: Ready at Gate"
+
+[node name="FlightPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 82.0
+offset_right = 440.0
+offset_bottom = 128.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pill")
+
+[node name="VBox" type="VBoxContainer" parent="FlightPanel"]
+layout_mode = 2
+
+[node name="FlightLabel" type="Label" parent="FlightPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Next: AE-101 -> London (LHR)"
 
 [node name="BottomBar" type="HBoxContainer" parent="."]
 layout_mode = 1
@@ -109,14 +126,25 @@ offset_top = -92.0
 offset_bottom = -20.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_constants/separation = 20
 alignment = 1
 
 [node name="LaunchButton" type="Button" parent="BottomBar"]
-custom_minimum_size = Vector2(260, 58)
+custom_minimum_size = Vector2(240, 58)
 layout_mode = 2
-theme_override_font_sizes/font_size = 19
+theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
 theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_normal")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_btn_disabled")
 text = "Board & Launch Flight"
+
+[node name="UpgradeButton" type="Button" parent="BottomBar"]
+custom_minimum_size = Vector2(260, 58)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_btn_disabled")
+text = "Upgrade Terminal Lv.2 ($10000)"

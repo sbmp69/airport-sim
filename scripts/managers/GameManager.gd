@@ -1,20 +1,24 @@
 extends Node
 
 const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.gd")
-const EconomyManagerScript = preload("res://scripts/managers/EconomyManager.gd")
-const PassengerScript = preload("res://scripts/passengers/Passenger.gd")
 
 @export var passenger_scene: PackedScene
 @export var aircraft: Node3D
 @export var economy: Node
+@export var flight_manager: Node
 @export var hud: Control
 @export var spawn_point: Node3D
+@export var checkin_point: Node3D
+@export var security_point: Node3D
 @export var boarding_point: Node3D
 @export var taxi_waypoints: Array[Node3D] = []
 
+var terminal_level: int = 1
+var upgrade_cost: int = 10000
 var _pending_passengers: int = 0
 var _spawn_timer: float = 0.0
 var _passengers_to_spawn: int = 0
+var _active_flight: Dictionary = {}
 
 
 func _ready() -> void:
@@ -23,10 +27,14 @@ func _ready() -> void:
 
 func _init_connections() -> void:
 	if economy and hud:
-		economy.cash_changed.connect(hud.update_cash)
+		economy.cash_changed.connect(_on_cash_changed)
 		economy.stats_changed.connect(hud.update_stats)
-		hud.update_cash(economy.cash)
-		hud.update_stats(economy.flights_completed, economy.passengers_served)
+		_on_cash_changed(economy.cash)
+		hud.update_stats(economy.flights_completed, economy.passengers_served, 0)
+
+	if flight_manager and hud:
+		flight_manager.schedule_updated.connect(hud.update_flight_info)
+		hud.update_flight_info(flight_manager.get_current_flight())
 
 	if aircraft:
 		aircraft.state_changed.connect(_on_aircraft_state_changed)
@@ -35,6 +43,7 @@ func _init_connections() -> void:
 
 	if hud:
 		hud.launch_requested.connect(_on_launch_requested)
+		hud.upgrade_requested.connect(_on_upgrade_requested)
 
 
 func _process(delta: float) -> void:
@@ -43,16 +52,31 @@ func _process(delta: float) -> void:
 		if _spawn_timer <= 0.0:
 			_spawn_passenger()
 			_passengers_to_spawn -= 1
-			_spawn_timer = 0.45
+			_spawn_timer = max(0.15, 0.45 - (terminal_level - 1) * 0.08)
 
 
 func _on_launch_requested() -> void:
 	if not aircraft or aircraft.current_state != RegionalAircraftScript.State.PARKED:
 		return
+	_active_flight = flight_manager.get_current_flight() if flight_manager else {"pax": 6, "reward": 2500, "cost": 400}
+	var pax_count: int = _active_flight.get("pax", 6)
 	aircraft.start_boarding()
-	_passengers_to_spawn = 6
-	_pending_passengers = 6
+	_passengers_to_spawn = pax_count
+	_pending_passengers = pax_count
 	_spawn_timer = 0.1
+
+
+func _on_upgrade_requested() -> void:
+	if economy and economy.spend(upgrade_cost):
+		terminal_level += 1
+		upgrade_cost = int(upgrade_cost * 1.6)
+		_on_cash_changed(economy.cash)
+
+
+func _on_cash_changed(new_cash: int) -> void:
+	if hud:
+		hud.update_cash(new_cash)
+		hud.update_upgrade_button(terminal_level, upgrade_cost, new_cash >= upgrade_cost)
 
 
 func _spawn_passenger() -> void:
@@ -63,7 +87,14 @@ func _spawn_passenger() -> void:
 	var offset := Vector3(randf_range(-1.0, 1.0), 0.0, randf_range(-1.0, 1.0))
 	pax.global_position = spawn_point.global_position + offset
 	pax.boarded.connect(_on_passenger_boarded)
-	pax.walk_to(boarding_point.global_position)
+
+	var path: Array[Vector3] = []
+	if checkin_point:
+		path.append(checkin_point.global_position + Vector3(randf_range(-0.5, 0.5), 0, 0))
+	if security_point:
+		path.append(security_point.global_position + Vector3(randf_range(-0.5, 0.5), 0, 0))
+	path.append(boarding_point.global_position)
+	pax.walk_path(path)
 
 
 func _on_passenger_boarded(_pax: Node3D) -> void:
@@ -78,9 +109,13 @@ func _on_passenger_boarded(_pax: Node3D) -> void:
 		aircraft.launch_flight(pts)
 
 
-func _on_flight_completed(passenger_count: int, reward: int) -> void:
+func _on_flight_completed(passenger_count: int, _default_reward: int) -> void:
+	var reward: int = _active_flight.get("reward", 2500) + (terminal_level - 1) * 400
+	var cost: int = _active_flight.get("cost", 400)
 	if economy:
-		economy.record_flight_completion(passenger_count, reward)
+		economy.record_flight_completion(passenger_count, reward, cost)
+	if flight_manager:
+		flight_manager.advance_schedule()
 
 
 func _on_aircraft_state_changed(new_state: int) -> void:
@@ -90,7 +125,7 @@ func _on_aircraft_state_changed(new_state: int) -> void:
 		RegionalAircraftScript.State.PARKED:
 			hud.update_status("Ready at Gate", true)
 		RegionalAircraftScript.State.BOARDING:
-			hud.update_status("Boarding...", false)
+			hud.update_status("Check-in & Boarding...", false)
 		RegionalAircraftScript.State.TAXIING:
 			hud.update_status("Taxiing to Runway", false)
 		RegionalAircraftScript.State.TAKEOFF:

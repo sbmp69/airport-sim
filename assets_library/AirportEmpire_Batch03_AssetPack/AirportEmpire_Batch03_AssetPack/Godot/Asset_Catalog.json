@@ -1,0 +1,478 @@
+{
+  "pack_name": "AirportEmpire_Batch03_AssetPack",
+  "batch_id": "03",
+  "theme": "Terminal Interiors and Airport People",
+  "godot_target_version": "4.8",
+  "coordinate_system": "Right-Handed Y-Up, 1 Unit = 1.0 Meter, Forward = +Z",
+  "total_assets": 22,
+  "textures": [
+    "Assets/Textures/T_AirportBatch03_Albedo_Grain.png",
+    "Assets/Textures/T_AirportBatch03_Roughness.png",
+    "Assets/Textures/T_AirportBatch03_Metallic.png",
+    "Assets/Textures/T_AirportBatch03_Normal.png"
+  ],
+  "assets": [
+    {
+      "id": "01",
+      "code": "Char_General_Passenger",
+      "display_name": "General Passenger",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_General_Passenger.blend",
+      "glb_path": "Assets/GLB/Char_General_Passenger.glb",
+      "dimensions_meters": {
+        "width_x": 0.588,
+        "height_y": 1.715,
+        "depth_z": 0.385
+      },
+      "mesh_stats": {
+        "sub_parts": 20,
+        "vertices": 1368,
+        "triangles": 864
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "02",
+      "code": "Char_Passenger_With_Suitcase",
+      "display_name": "Passenger With Suitcase",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Passenger_With_Suitcase.blend",
+      "glb_path": "Assets/GLB/Char_Passenger_With_Suitcase.glb",
+      "dimensions_meters": {
+        "width_x": 0.824,
+        "height_y": 1.715,
+        "depth_z": 0.34
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1392,
+        "triangles": 876
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "03",
+      "code": "Char_Business_Passenger",
+      "display_name": "Business Passenger",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Business_Passenger.blend",
+      "glb_path": "Assets/GLB/Char_Business_Passenger.glb",
+      "dimensions_meters": {
+        "width_x": 0.655,
+        "height_y": 1.744,
+        "depth_z": 0.407
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1392,
+        "triangles": 876
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "04",
+      "code": "Char_VIP_Passenger",
+      "display_name": "VIP Passenger",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_VIP_Passenger.blend",
+      "glb_path": "Assets/GLB/Char_VIP_Passenger.glb",
+      "dimensions_meters": {
+        "width_x": 0.591,
+        "height_y": 1.725,
+        "depth_z": 0.272
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1392,
+        "triangles": 876
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "05",
+      "code": "Char_Airport_Manager",
+      "display_name": "Airport Manager",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Airport_Manager.blend",
+      "glb_path": "Assets/GLB/Char_Airport_Manager.glb",
+      "dimensions_meters": {
+        "width_x": 0.605,
+        "height_y": 1.764,
+        "depth_z": 0.288
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1392,
+        "triangles": 876
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "06",
+      "code": "Char_CheckIn_Agent",
+      "display_name": "Check-in Agent",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_CheckIn_Agent.blend",
+      "glb_path": "Assets/GLB/Char_CheckIn_Agent.glb",
+      "dimensions_meters": {
+        "width_x": 0.571,
+        "height_y": 1.666,
+        "depth_z": 0.262
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1392,
+        "triangles": 876
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "07",
+      "code": "Char_Security_Officer",
+      "display_name": "Security Officer",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Security_Officer.blend",
+      "glb_path": "Assets/GLB/Char_Security_Officer.glb",
+      "dimensions_meters": {
+        "width_x": 0.612,
+        "height_y": 1.836,
+        "depth_z": 0.385
+      },
+      "mesh_stats": {
+        "sub_parts": 22,
+        "vertices": 1490,
+        "triangles": 940
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "08",
+      "code": "Char_Ground_Staff",
+      "display_name": "Ground Staff",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Ground_Staff.blend",
+      "glb_path": "Assets/GLB/Char_Ground_Staff.glb",
+      "dimensions_meters": {
+        "width_x": 0.591,
+        "height_y": 1.725,
+        "depth_z": 0.277
+      },
+      "mesh_stats": {
+        "sub_parts": 22,
+        "vertices": 1416,
+        "triangles": 888
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "09",
+      "code": "Char_Baggage_Handler",
+      "display_name": "Baggage Handler",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Baggage_Handler.blend",
+      "glb_path": "Assets/GLB/Char_Baggage_Handler.glb",
+      "dimensions_meters": {
+        "width_x": 0.595,
+        "height_y": 1.77,
+        "depth_z": 0.278
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1466,
+        "triangles": 928
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "10",
+      "code": "Char_Pilot",
+      "display_name": "Pilot",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Pilot.blend",
+      "glb_path": "Assets/GLB/Char_Pilot.glb",
+      "dimensions_meters": {
+        "width_x": 0.714,
+        "height_y": 1.826,
+        "depth_z": 0.309
+      },
+      "mesh_stats": {
+        "sub_parts": 22,
+        "vertices": 1490,
+        "triangles": 940
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "11",
+      "code": "Char_Cabin_Crew",
+      "display_name": "Cabin Crew",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Cabin_Crew.blend",
+      "glb_path": "Assets/GLB/Char_Cabin_Crew.glb",
+      "dimensions_meters": {
+        "width_x": 0.571,
+        "height_y": 1.71,
+        "depth_z": 0.262
+      },
+      "mesh_stats": {
+        "sub_parts": 21,
+        "vertices": 1466,
+        "triangles": 928
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "12",
+      "code": "Char_Cleaner",
+      "display_name": "Cleaner",
+      "category": "Characters",
+      "blend_path": "Assets/Blender/Char_Cleaner.blend",
+      "glb_path": "Assets/GLB/Char_Cleaner.glb",
+      "dimensions_meters": {
+        "width_x": 0.712,
+        "height_y": 1.686,
+        "depth_z": 0.265
+      },
+      "mesh_stats": {
+        "sub_parts": 22,
+        "vertices": 1490,
+        "triangles": 940
+      },
+      "rigging_ready": true,
+      "collision_preset": "CapsuleShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "13",
+      "code": "Equip_Enhanced_CheckIn_Counter",
+      "display_name": "Enhanced Check-in Counter",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Enhanced_CheckIn_Counter.blend",
+      "glb_path": "Assets/GLB/Equip_Enhanced_CheckIn_Counter.glb",
+      "dimensions_meters": {
+        "width_x": 2.36,
+        "height_y": 1.44,
+        "depth_z": 1.005
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "14",
+      "code": "Equip_Security_Scanner",
+      "display_name": "Security Scanner",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Security_Scanner.blend",
+      "glb_path": "Assets/GLB/Equip_Security_Scanner.glb",
+      "dimensions_meters": {
+        "width_x": 3.4,
+        "height_y": 1.5,
+        "depth_z": 1.235
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 242,
+        "triangles": 136
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "15",
+      "code": "Equip_Metal_Detector",
+      "display_name": "Metal Detector",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Metal_Detector.blend",
+      "glb_path": "Assets/GLB/Equip_Metal_Detector.glb",
+      "dimensions_meters": {
+        "width_x": 1.04,
+        "height_y": 2.25,
+        "depth_z": 0.76
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "16",
+      "code": "Equip_Terminal_Seating_Cluster",
+      "display_name": "Terminal Seating Cluster",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Terminal_Seating_Cluster.blend",
+      "glb_path": "Assets/GLB/Equip_Terminal_Seating_Cluster.glb",
+      "dimensions_meters": {
+        "width_x": 2.5,
+        "height_y": 0.89,
+        "depth_z": 0.56
+      },
+      "mesh_stats": {
+        "sub_parts": 15,
+        "vertices": 360,
+        "triangles": 180
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "17",
+      "code": "Equip_Baggage_Claim_Carousel",
+      "display_name": "Baggage Claim Carousel",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Baggage_Claim_Carousel.blend",
+      "glb_path": "Assets/GLB/Equip_Baggage_Claim_Carousel.glb",
+      "dimensions_meters": {
+        "width_x": 6.2,
+        "height_y": 1.425,
+        "depth_z": 3.4
+      },
+      "mesh_stats": {
+        "sub_parts": 4,
+        "vertices": 96,
+        "triangles": 48
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "18",
+      "code": "Equip_Baggage_Conveyor",
+      "display_name": "Baggage Conveyor",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Baggage_Conveyor.blend",
+      "glb_path": "Assets/GLB/Equip_Baggage_Conveyor.glb",
+      "dimensions_meters": {
+        "width_x": 3.2,
+        "height_y": 0.83,
+        "depth_z": 0.955
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "19",
+      "code": "Equip_Flight_Info_Display",
+      "display_name": "Flight Information Display",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Flight_Info_Display.blend",
+      "glb_path": "Assets/GLB/Equip_Flight_Info_Display.glb",
+      "dimensions_meters": {
+        "width_x": 2.76,
+        "height_y": 2.6,
+        "depth_z": 0.56
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "20",
+      "code": "Equip_Airport_Info_Desk",
+      "display_name": "Airport Information Desk",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Airport_Info_Desk.blend",
+      "glb_path": "Assets/GLB/Equip_Airport_Info_Desk.glb",
+      "dimensions_meters": {
+        "width_x": 3.0,
+        "height_y": 2.2,
+        "depth_z": 1.56
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "21",
+      "code": "Equip_Immigration_Counter",
+      "display_name": "Immigration Counter",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Immigration_Counter.blend",
+      "glb_path": "Assets/GLB/Equip_Immigration_Counter.glb",
+      "dimensions_meters": {
+        "width_x": 1.8,
+        "height_y": 2.35,
+        "depth_z": 1.525
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "22",
+      "code": "Equip_Staff_Workstation",
+      "display_name": "Staff Workstation",
+      "category": "Terminal_Equipment",
+      "blend_path": "Assets/Blender/Equip_Staff_Workstation.blend",
+      "glb_path": "Assets/GLB/Equip_Staff_Workstation.glb",
+      "dimensions_meters": {
+        "width_x": 1.76,
+        "height_y": 1.25,
+        "depth_z": 0.96
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "rigging_ready": false,
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+IMPORT TASK: AirportEmpire_Batch05_AssetPack (Advanced Airport Operations)
+
+1. Load `Godot/Asset_Catalog.json` and validate all 30 `.glb` files in `Assets/GLB/` (`Veh_Water_Service_Truck.glb` through `Equip_Aircraft_Tow_Bar.glb`).
+2. Import all 30 models into Godot 4.8 under `res://assets/airport_empire/batch_05/` at 1.0m metric scale, Y-up orientation, and floor/pavement (`Y = 0.0`) origin pivots.
+3. Configure Ground Support Vehicles (`Veh_*`, 10 assets):
+   - Root node: `CharacterBody3D` or `VehicleBody3D` with convex collision hulls.
+   - Expose lift/boom sub-nodes (`Main_Roller_Deck`, `Elevated_Work_Platform`, `Telescopic_Spray_Boom`, `Refrigerated_Van_Body`) for turnaround animation tracks.
+4. Configure Airport Infrastructure (`Infra_*`, 10 assets):
+   - Root node: `StaticBody3D` (or `Node3D` for flush runway/taxiway markings) aligned on a `1.0m` grid.
+   - Connect `Infra_Runway_Threshold_Markings`, `Infra_Runway_Centerline_Lights`, `Infra_Runway_Edge_Lights`, `Infra_Taxiway_Intersection`, `Infra_Holding_Position_Markings`, `Infra_Remote_Aircraft_Stand`, and `Infra_Cargo_Apron`.
+5. Configure Operational Equipment (`Equip_*`, 10 assets):
+   - Root node: `RigidBody3D` or `AnimatableBody3D` with convex colliders; attach `Equip_Aircraft_Wheel_Chocks`, `Equip_Ground_Power_Unit`, `Equip_Aircraft_AC_Unit`, `Equip_Baggage_Containers`, and `Equip_Traffic_Cones` around active aircraft stands.
+6. Bind shared PBR textures from `Assets/Textures/` (`T_AirportBatch05_Roughness.png`, `T_AirportBatch05_Metallic.png`, `T_AirportBatch05_Normal.png`) and assemble an airside ramp operations test scene.

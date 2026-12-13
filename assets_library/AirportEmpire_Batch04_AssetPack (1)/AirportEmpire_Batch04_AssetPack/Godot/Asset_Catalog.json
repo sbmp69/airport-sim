@@ -1,0 +1,516 @@
+{
+  "pack_name": "AirportEmpire_Batch04_AssetPack",
+  "batch_id": "04",
+  "theme": "Airport Expansion and Commercial Facilities",
+  "godot_target_version": "4.8",
+  "coordinate_system": "Right-Handed Y-Up, 1 Unit = 1.0 Meter, Floor Origin = (0, 0, 0), Forward = +Z",
+  "total_assets": 25,
+  "textures": [
+    "Assets/Textures/T_AirportBatch04_Albedo_Surface.png",
+    "Assets/Textures/T_AirportBatch04_Roughness.png",
+    "Assets/Textures/T_AirportBatch04_Metallic.png",
+    "Assets/Textures/T_AirportBatch04_Normal.png"
+  ],
+  "assets": [
+    {
+      "id": "01",
+      "code": "Bldg_Secondary_Terminal",
+      "display_name": "Secondary Terminal",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Secondary_Terminal.blend",
+      "glb_path": "Assets/GLB/Bldg_Secondary_Terminal.glb",
+      "dimensions_meters": {
+        "width_x": 36.8,
+        "height_y": 11.025,
+        "depth_z": 25.9
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "02",
+      "code": "Bldg_International_Terminal",
+      "display_name": "International Terminal",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_International_Terminal.blend",
+      "glb_path": "Assets/GLB/Bldg_International_Terminal.glb",
+      "dimensions_meters": {
+        "width_x": 54.0,
+        "height_y": 13.25,
+        "depth_z": 34.3
+      },
+      "mesh_stats": {
+        "sub_parts": 10,
+        "vertices": 240,
+        "triangles": 120
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "03",
+      "code": "Bldg_Aircraft_Hangar",
+      "display_name": "Aircraft Hangar",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Aircraft_Hangar.blend",
+      "glb_path": "Assets/GLB/Bldg_Aircraft_Hangar.glb",
+      "dimensions_meters": {
+        "width_x": 44.0,
+        "height_y": 16.554,
+        "depth_z": 38.0
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 278,
+        "triangles": 156
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "04",
+      "code": "Bldg_Cargo_Terminal",
+      "display_name": "Cargo Terminal",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Cargo_Terminal.blend",
+      "glb_path": "Assets/GLB/Bldg_Cargo_Terminal.glb",
+      "dimensions_meters": {
+        "width_x": 34.6,
+        "height_y": 10.4,
+        "depth_z": 22.8
+      },
+      "mesh_stats": {
+        "sub_parts": 12,
+        "vertices": 288,
+        "triangles": 144
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "05",
+      "code": "Bldg_Maintenance_Building",
+      "display_name": "Maintenance Building",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Maintenance_Building.blend",
+      "glb_path": "Assets/GLB/Bldg_Maintenance_Building.glb",
+      "dimensions_meters": {
+        "width_x": 22.0,
+        "height_y": 8.525,
+        "depth_z": 16.0
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "06",
+      "code": "Bldg_Fire_Station",
+      "display_name": "Fire Station",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Fire_Station.blend",
+      "glb_path": "Assets/GLB/Bldg_Fire_Station.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 10.6,
+        "depth_z": 16.0
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "07",
+      "code": "Bldg_Fuel_Depot",
+      "display_name": "Fuel Depot",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Fuel_Depot.blend",
+      "glb_path": "Assets/GLB/Bldg_Fuel_Depot.glb",
+      "dimensions_meters": {
+        "width_x": 26.0,
+        "height_y": 7.6,
+        "depth_z": 18.0
+      },
+      "mesh_stats": {
+        "sub_parts": 9,
+        "vertices": 854,
+        "triangles": 552
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "08",
+      "code": "Bldg_Administration_Building",
+      "display_name": "Administration Building",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Administration_Building.blend",
+      "glb_path": "Assets/GLB/Bldg_Administration_Building.glb",
+      "dimensions_meters": {
+        "width_x": 24.0,
+        "height_y": 14.225,
+        "depth_z": 17.6
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "09",
+      "code": "Bldg_Airport_Hotel",
+      "display_name": "Airport Hotel",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Airport_Hotel.blend",
+      "glb_path": "Assets/GLB/Bldg_Airport_Hotel.glb",
+      "dimensions_meters": {
+        "width_x": 28.0,
+        "height_y": 22.0,
+        "depth_z": 20.1
+      },
+      "mesh_stats": {
+        "sub_parts": 8,
+        "vertices": 192,
+        "triangles": 96
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "10",
+      "code": "Bldg_Parking_Garage",
+      "display_name": "Parking Garage",
+      "category": "Buildings",
+      "blend_path": "Assets/Blender/Bldg_Parking_Garage.blend",
+      "glb_path": "Assets/GLB/Bldg_Parking_Garage.glb",
+      "dimensions_meters": {
+        "width_x": 36.3,
+        "height_y": 14.4,
+        "depth_z": 24.225
+      },
+      "mesh_stats": {
+        "sub_parts": 15,
+        "vertices": 360,
+        "triangles": 180
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "11",
+      "code": "Comm_Coffee_Shop",
+      "display_name": "Coffee Shop",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Coffee_Shop.blend",
+      "glb_path": "Assets/GLB/Comm_Coffee_Shop.glb",
+      "dimensions_meters": {
+        "width_x": 6.4,
+        "height_y": 3.375,
+        "depth_z": 4.7
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "12",
+      "code": "Comm_Fast_Food_Restaurant",
+      "display_name": "Fast Food Restaurant",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Fast_Food_Restaurant.blend",
+      "glb_path": "Assets/GLB/Comm_Fast_Food_Restaurant.glb",
+      "dimensions_meters": {
+        "width_x": 8.2,
+        "height_y": 3.6,
+        "depth_z": 5.4
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "13",
+      "code": "Comm_Airport_Restaurant",
+      "display_name": "Airport Restaurant",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Airport_Restaurant.blend",
+      "glb_path": "Assets/GLB/Comm_Airport_Restaurant.glb",
+      "dimensions_meters": {
+        "width_x": 10.5,
+        "height_y": 3.775,
+        "depth_z": 7.0
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "14",
+      "code": "Comm_Convenience_Store",
+      "display_name": "Convenience Store",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Convenience_Store.blend",
+      "glb_path": "Assets/GLB/Comm_Convenience_Store.glb",
+      "dimensions_meters": {
+        "width_x": 7.0,
+        "height_y": 3.375,
+        "depth_z": 5.0
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "15",
+      "code": "Comm_Duty_Free_Shop",
+      "display_name": "Duty-Free Shop",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Duty_Free_Shop.blend",
+      "glb_path": "Assets/GLB/Comm_Duty_Free_Shop.glb",
+      "dimensions_meters": {
+        "width_x": 11.0,
+        "height_y": 3.8,
+        "depth_z": 7.4
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "16",
+      "code": "Comm_Gift_Shop",
+      "display_name": "Gift Shop",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Gift_Shop.blend",
+      "glb_path": "Assets/GLB/Comm_Gift_Shop.glb",
+      "dimensions_meters": {
+        "width_x": 6.8,
+        "height_y": 3.375,
+        "depth_z": 4.8
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 194,
+        "triangles": 108
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "17",
+      "code": "Comm_Vending_Machine",
+      "display_name": "Vending Machine",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Vending_Machine.blend",
+      "glb_path": "Assets/GLB/Comm_Vending_Machine.glb",
+      "dimensions_meters": {
+        "width_x": 1.15,
+        "height_y": 2.04,
+        "depth_z": 0.945
+      },
+      "mesh_stats": {
+        "sub_parts": 5,
+        "vertices": 120,
+        "triangles": 60
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "18",
+      "code": "Comm_Premium_Lounge",
+      "display_name": "Premium Lounge",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Premium_Lounge.blend",
+      "glb_path": "Assets/GLB/Comm_Premium_Lounge.glb",
+      "dimensions_meters": {
+        "width_x": 12.0,
+        "height_y": 3.775,
+        "depth_z": 8.0
+      },
+      "mesh_stats": {
+        "sub_parts": 7,
+        "vertices": 168,
+        "triangles": 84
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "19",
+      "code": "Comm_Retail_Shop",
+      "display_name": "Retail Shop",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Retail_Shop.blend",
+      "glb_path": "Assets/GLB/Comm_Retail_Shop.glb",
+      "dimensions_meters": {
+        "width_x": 8.0,
+        "height_y": 3.575,
+        "depth_z": 5.6
+      },
+      "mesh_stats": {
+        "sub_parts": 6,
+        "vertices": 144,
+        "triangles": 72
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "20",
+      "code": "Comm_Restaurant_Seating_Set",
+      "display_name": "Restaurant Seating Set",
+      "category": "Commercial_Facilities",
+      "blend_path": "Assets/Blender/Comm_Restaurant_Seating_Set.blend",
+      "glb_path": "Assets/GLB/Comm_Restaurant_Seating_Set.glb",
+      "dimensions_meters": {
+        "width_x": 1.35,
+        "height_y": 0.91,
+        "depth_z": 1.69
+      },
+      "mesh_stats": {
+        "sub_parts": 15,
+        "vertices": 360,
+        "triangles": 180
+      },
+      "collision_preset": "ConcavePolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "21",
+      "code": "Air_Regional_Jet",
+      "display_name": "Regional Jet",
+      "category": "Aircraft",
+      "blend_path": "Assets/Blender/Air_Regional_Jet.blend",
+      "glb_path": "Assets/GLB/Air_Regional_Jet.glb",
+      "dimensions_meters": {
+        "width_x": 26.24,
+        "height_y": 7.6,
+        "depth_z": 29.0
+      },
+      "mesh_stats": {
+        "sub_parts": 19,
+        "vertices": 1344,
+        "triangles": 852
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "22",
+      "code": "Air_Narrowbody_Passenger",
+      "display_name": "Narrowbody Passenger Aircraft",
+      "category": "Aircraft",
+      "blend_path": "Assets/Blender/Air_Narrowbody_Passenger.blend",
+      "glb_path": "Assets/GLB/Air_Narrowbody_Passenger.glb",
+      "dimensions_meters": {
+        "width_x": 36.04,
+        "height_y": 11.8,
+        "depth_z": 39.5
+      },
+      "mesh_stats": {
+        "sub_parts": 19,
+        "vertices": 1344,
+        "triangles": 852
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "23",
+      "code": "Air_Widebody_Passenger",
+      "display_name": "Widebody Passenger Aircraft",
+      "category": "Aircraft",
+      "blend_path": "Assets/Blender/Air_Widebody_Passenger.blend",
+      "glb_path": "Assets/GLB/Air_Widebody_Passenger.glb",
+      "dimensions_meters": {
+        "width_x": 61.24,
+        "height_y": 17.5,
+        "depth_z": 64.0
+      },
+      "mesh_stats": {
+        "sub_parts": 19,
+        "vertices": 1344,
+        "triangles": 852
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "24",
+      "code": "Air_Cargo_Aircraft",
+      "display_name": "Cargo Aircraft",
+      "category": "Aircraft",
+      "blend_path": "Assets/Blender/Air_Cargo_Aircraft.blend",
+      "glb_path": "Assets/GLB/Air_Cargo_Aircraft.glb",
+      "dimensions_meters": {
+        "width_x": 64.74,
+        "height_y": 18.2,
+        "depth_z": 68.0
+      },
+      "mesh_stats": {
+        "sub_parts": 22,
+        "vertices": 1686,
+        "triangles": 1076
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    },
+    {
+      "id": "25",
+      "code": "Air_Business_Jet",
+      "display_name": "Business Jet",
+      "category": "Aircraft",
+      "blend_path": "Assets/Blender/Air_Business_Jet.blend",
+      "glb_path": "Assets/GLB/Air_Business_Jet.glb",
+      "dimensions_meters": {
+        "width_x": 19.74,
+        "height_y": 6.1,
+        "depth_z": 21.0
+      },
+      "mesh_stats": {
+        "sub_parts": 19,
+        "vertices": 1344,
+        "triangles": 852
+      },
+      "collision_preset": "ConvexPolygonShape3D",
+      "validation_status": "VALIDATED"
+    }
+  ]
+}
