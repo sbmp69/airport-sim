@@ -12,6 +12,8 @@ const RegionalAircraftScript = preload("res://scripts/aircraft/RegionalAircraft.
 @export var checkin_point: Node3D
 @export var security_point: Node3D
 @export var boarding_point: Node3D
+@export var fuel_tanker: Node3D
+@export var pushback_tug: Node3D
 @export var taxi_waypoints: Array[Node3D] = []
 
 var terminal_level: int = 1
@@ -69,6 +71,8 @@ func _on_launch_requested() -> void:
 	_active_flight = flight_manager.get_current_flight() if flight_manager else {"pax": 6, "reward": 2500, "cost": 400}
 	var pax_count: int = _active_flight.get("pax", 6)
 	aircraft.start_boarding()
+	if fuel_tanker and aircraft:
+		fuel_tanker.dispatch_to(aircraft.global_position + Vector3(2.5, 0, 2.5))
 	_passengers_to_spawn = pax_count
 	_pending_passengers = pax_count
 	_spawn_timer = 0.1
@@ -110,6 +114,8 @@ func _on_passenger_boarded(_pax: Node3D) -> void:
 		aircraft.add_passenger()
 	_pending_passengers -= 1
 	if _pending_passengers <= 0 and aircraft and aircraft.current_state == RegionalAircraftScript.State.BOARDING:
+		if pushback_tug:
+			pushback_tug.dispatch_to(aircraft.global_position + Vector3(-3.0, 0, 0))
 		var pts: Array[Vector3] = []
 		for wp in taxi_waypoints:
 			if wp:

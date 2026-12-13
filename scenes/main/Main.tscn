@@ -14,6 +14,10 @@
 [ext_resource type="PackedScene" path="res://assets/models/batch06/Env_Trees.glb" id="12_trees"]
 [ext_resource type="Script" path="res://scripts/managers/FlightManager.gd" id="13_fm"]
 [ext_resource type="Script" path="res://scripts/managers/ConstructionManager.gd" id="21_cm"]
+[ext_resource type="Script" path="res://scripts/vehicles/GroundVehicle.gd" id="22_gv"]
+[ext_resource type="PackedScene" path="res://assets/models/batch03/Char_CheckIn_Agent.glb" id="23_staff1"]
+[ext_resource type="PackedScene" path="res://assets/models/batch03/Char_Security_Officer.glb" id="24_staff2"]
+[ext_resource type="PackedScene" path="res://assets/models/batch03/Char_Ground_Staff.glb" id="25_staff3"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-007_Apron.glb" id="14_apron"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/GRD-004_Taxiway_Segment.glb" id="15_taxi"]
 [ext_resource type="PackedScene" path="res://assets/models/batch01/STR-005_Jet_Bridge.glb" id="16_bridge"]
@@ -86,9 +90,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -14)
 
 [node name="PushbackTug" parent="." instance=ExtResource("10_tug")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.1, -6)
+script = ExtResource("22_gv")
 
 [node name="FuelTanker" parent="." instance=ExtResource("11_fuel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.1, 7)
+script = ExtResource("22_gv")
+
+[node name="CheckInAgent" parent="." instance=ExtResource("23_staff1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 5)
+
+[node name="SecurityOfficer" parent="." instance=ExtResource("24_staff2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 3)
+
+[node name="GroundStaff" parent="." instance=ExtResource("25_staff3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.1, -3)
 
 [node name="RoadNetwork" parent="." instance=ExtResource("18_road")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0.02, 0)
@@ -137,7 +152,7 @@ script = ExtResource("21_cm")
 camera = NodePath("../IsometricCamera")
 economy = NodePath("../EconomyManager")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "taxi_waypoints")]
+[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("aircraft", "economy", "flight_manager", "construction_manager", "hud", "spawn_point", "checkin_point", "security_point", "boarding_point", "fuel_tanker", "pushback_tug", "taxi_waypoints")]
 script = ExtResource("2_gm")
 passenger_scene = ExtResource("4_pax")
 aircraft = NodePath("../RegionalAircraft")
@@ -149,6 +164,8 @@ spawn_point = NodePath("../SpawnPoint")
 checkin_point = NodePath("../CheckInPoint")
 security_point = NodePath("../SecurityPoint")
 boarding_point = NodePath("../BoardingPoint")
+fuel_tanker = NodePath("../FuelTanker")
+pushback_tug = NodePath("../PushbackTug")
 taxi_waypoints = [NodePath("../Waypoint1"), NodePath("../Waypoint2")]
 
 [node name="HUD" parent="." instance=ExtResource("6_hud")]

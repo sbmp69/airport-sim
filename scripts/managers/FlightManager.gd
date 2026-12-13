@@ -4,10 +4,10 @@ extends Node
 signal schedule_updated(current_flight: Dictionary)
 
 const DESTINATIONS: Array[Dictionary] = [
-	{"code": "AE-101", "city": "London (LHR)", "pax": 8, "reward": 3200, "cost": 450},
-	{"code": "AE-204", "city": "Dubai (DXB)", "pax": 10, "reward": 4100, "cost": 600},
-	{"code": "AE-309", "city": "Tokyo (HND)", "pax": 12, "reward": 5000, "cost": 750},
-	{"code": "AE-412", "city": "New York (JFK)", "pax": 10, "reward": 4500, "cost": 650},
+	{"code": "AE-101", "city": "London (LHR)", "aircraft": "Regional Turboprop", "pax": 8, "reward": 3200, "cost": 450},
+	{"code": "AE-204", "city": "Dubai (DXB)", "aircraft": "Regional Jet", "pax": 10, "reward": 4100, "cost": 600},
+	{"code": "AE-309", "city": "Tokyo (HND)", "aircraft": "Narrowbody", "pax": 12, "reward": 5000, "cost": 750},
+	{"code": "AE-412", "city": "New York (JFK)", "aircraft": "Widebody", "pax": 14, "reward": 6200, "cost": 950},
 ]
 
 var _index: int = 0

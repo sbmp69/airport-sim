@@ -41,9 +41,10 @@ func update_status(text: String, can_launch: bool) -> void:
 func update_flight_info(flight: Dictionary) -> void:
 	if flight.is_empty():
 		return
-	flight_label.text = "Next: %s -> %s (%d Pax | +$%d)" % [
+	flight_label.text = "Next: %s -> %s [%s] (%d Pax | +$%d)" % [
 		flight.get("code", "AE-100"),
 		flight.get("city", "Unknown"),
+		flight.get("aircraft", "Regional"),
 		flight.get("pax", 6),
 		flight.get("reward", 2500) - flight.get("cost", 400)
 	]
